@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 30" width="232" height="30">
+  <style><![CDATA[
+    @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-16px)}}
+    .s{animation:slide .8s linear infinite}
+    @media (prefers-reduced-motion:reduce){.s{animation:none}}
+  ]]></style>
+  <defs>
+    <pattern id="stripe" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="16" fill="#fbbf24"/>
+    </pattern>
+    <clipPath id="pill">
+      <rect x="0.5" y="0.5" width="231" height="29" rx="14.5"/>
+    </clipPath>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="232" y2="0">
+      <stop offset="0" stop-color="#080b14" stop-opacity=".97"/>
+      <stop offset=".22" stop-color="#080b14" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#080b14" stop-opacity="0"/>
+      <stop offset=".78" stop-color="#080b14" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#080b14" stop-opacity=".97"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#pill)">
+    <rect x="0" y="0" width="232" height="30" fill="#080b14"/>
+    <g class="s" opacity=".26">
+      <rect x="-32" y="0" width="296" height="30" fill="url(#stripe)"/>
+    </g>
+    <rect x="0" y="0" width="232" height="30" fill="url(#fade)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="231" height="29" rx="14.5" fill="none" stroke="#f59e0b" stroke-opacity=".30"/>
+
+  <!-- the cone is drawn rather than set as an emoji glyph: SVG in a README has
+       no emoji font available, so a text emoji would fall back to a box -->
+  <g transform="translate(60 0)">
+    <path d="M9 9.5 L12.6 21 L5.4 21 Z" fill="#fbbf24"/>
+    <rect x="4.2" y="21" width="9.6" height="2.2" rx="1.1" fill="#f59e0b"/>
+    <path d="M8.1 13.4 L13.4 13.4 L14 16 L7.5 16 Z" fill="#080b14" fill-opacity=".65"/>
+  </g>
+  <text x="128" y="20" font-size="13" text-anchor="middle"
+        font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+        fill="#f8d9a0">WIP · 施工中</text>
+</svg>
