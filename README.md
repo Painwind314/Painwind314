@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**djavgira/djavgira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/ascii-art.svg" alt="ASCII art portrait" width="440">
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+```text
+build/render.py  →  assets/ascii-art.svg
+```
+
+The portrait is drawn as text: each cell takes one glyph from a short density
+ramp, the glyph is filled by a single vertical gradient, and the rows fade in
+top to bottom. Rebuild with `python3 build/render.py`.
